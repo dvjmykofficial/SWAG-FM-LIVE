@@ -1,0 +1,54 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#0B0E14" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="18dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="SWAG FM LIVE" android:textColor="#E7BC55" android:textSize="29sp"
+            android:textStyle="bold" android:gravity="center" android:layout_marginTop="20dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="YOUR RADIO • YOUR MUSIC" android:textColor="#B9C0CC"
+            android:textSize="12sp" android:gravity="center" android:layout_marginTop="4dp"/>
+        <TextView android:id="@+id/status" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="RADIO READY"
+            android:textColor="#E7BC55" android:textStyle="bold" android:gravity="center"
+            android:padding="14dp" android:layout_marginTop="24dp" android:background="#1A202B"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="PLAY FROM PHONE" android:textColor="#E7BC55"
+            android:textStyle="bold" android:layout_marginTop="22dp"/>
+        <Button android:id="@+id/localButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="CHOOSE MUSIC FROM PHONE"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="PLAY ONLINE AUDIO / RADIO LINK" android:textColor="#E7BC55"
+            android:textStyle="bold" android:layout_marginTop="20dp"/>
+        <EditText android:id="@+id/streamUrl" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Paste direct MP3 / AAC / radio stream URL"
+            android:inputType="textUri" android:singleLine="true" android:textColor="#FFFFFF"
+            android:textColorHint="#8992A2" android:padding="12dp" android:backgroundTint="#D9AD43"/>
+        <Button android:id="@+id/streamButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="PLAY ONLINE AUDIO"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="YOUTUBE" android:textColor="#E7BC55" android:textStyle="bold"
+            android:layout_marginTop="20dp"/>
+        <EditText android:id="@+id/youtubeUrl" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Paste YouTube video / live link"
+            android:inputType="textUri" android:singleLine="true" android:textColor="#FFFFFF"
+            android:textColorHint="#8992A2" android:padding="12dp" android:backgroundTint="#D9AD43"/>
+        <Button android:id="@+id/youtubeButton" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="PLAY YOUTUBE"/>
+        <WebView android:id="@+id/youtubePlayer" android:layout_width="match_parent"
+            android:layout_height="230dp" android:layout_marginTop="10dp"
+            android:background="#000000"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="18dp">
+            <Button android:id="@+id/pauseButton" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1" android:text="PAUSE"/>
+            <Button android:id="@+id/stopButton" android:layout_width="0dp"
+                android:layout_height="wrap_content" android:layout_weight="1" android:text="STOP"/>
+        </LinearLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Note: Online audio needs a direct public audio-stream URL. YouTube plays in its embedded player. Spotify, YouTube Music and other protected services may not allow playback inside a third-party radio app."
+            android:textColor="#929BAA" android:textSize="11sp" android:gravity="center"
+            android:layout_marginTop="16dp" android:layout_marginBottom="18dp"/>
+    </LinearLayout>
+</ScrollView>
